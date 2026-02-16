@@ -44,7 +44,7 @@ export class InputService {
     result.y = this.keysPressed.has('KeyU');
     
     result.l = this.keysPressed.has('KeyQ');
-    result.r = this.keysPressed.has('KeyW'); 
+    result.r = this.keysPressed.has('KeyE'); 
     
     result.start = this.keysPressed.has('Enter');
     result.select = this.keysPressed.has('ShiftLeft') || this.keysPressed.has('ShiftRight');
